@@ -147,7 +147,7 @@ const aslUniversalData = [
         hiGrade: 'कक्षा 1 - बुनियादी संख्या ज्ञान',
         educatorNote: 'A small, steady wrist motion distinguishes 10 from a static thumbs-up.',
         hiEducatorNote: 'कलाई की हल्की और स्थिर गति इसे सामान्य थम्स-अप से अलग करती है।'
-    }
+    },
 ];
 
 const islOfficialData = [
