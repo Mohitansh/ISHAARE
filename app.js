@@ -792,7 +792,7 @@ const islOfficialData = [
         educatorNote: 'Works well for homework reminders and dispersal routines.',
         hiEducatorNote: 'होमवर्क याद दिलाने और छुट्टी की दिनचर्या के लिए उपयुक्त है।'
     } 
-]
+]; 
 
 let currentMode = 'asl';
 let currentLang = 'en';
