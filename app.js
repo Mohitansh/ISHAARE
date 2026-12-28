@@ -268,8 +268,7 @@ const aslUniversalData = [
         hiGrade: 'कक्षा 1-4 - दैनिक शब्दावली',
         educatorNote: 'Helpful for dismissal routines and family discussions.',
         hiEducatorNote: 'छुट्टी के समय और परिवार से जुड़ी बातचीत में उपयोगी है।'
-    }
-
+    } 
 ];
 
 const islOfficialData = [
