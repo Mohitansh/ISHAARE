@@ -648,7 +648,7 @@ function switchPrimaryMode(mode) {
     renderCards();
 }
 
-function openDetailModal(id) {
+function openDetailModalid) {
     const dataset = getActiveDataset();
     const item = dataset.find(i => i.id === id);
     if (!item || !detailModal) return;
