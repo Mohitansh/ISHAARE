@@ -670,7 +670,129 @@ const islOfficialData = [
         hiGrade: 'ISL संख्यात्मकता स्तर 1',
         educatorNote: 'Marks completion of the first decade in classroom counting drills.',
         hiEducatorNote: 'कक्षा के गिनती अभ्यास में पहले दहाई चक्र को पूरा करता है।'
-    } 
+    },
+  // --- ISL OFFICIAL (ISLRTC) DAILY USE: CLASSROOM & ROUTINE (ENGLISH + HINDI) ---
+    {
+        id: 'isl-daily-water',
+        category: 'daily',
+        titleEn: 'ISL Water (ISLRTC)',
+        titleHi: 'ISL पानी (ISLRTC मानक)',
+        descEn: 'Bring the index finger near the mouth in a drinking-cup orientation following ISLRTC lexicon.',
+        hiDescEn: 'ISLRTC शब्दकोश के अनुसार, पीने की मुद्रा में तर्जनी को मुंह के पास लाएं।',
+        grade: 'ISL Everyday Communication',
+        hiGrade: 'ISL दैनिक संवाद',
+        educatorNote: 'Aligned with Indian Sign Language classroom basics for hydration needs.',
+        hiEducatorNote: 'पानी की जरूरत के लिए भारतीय सांकेतिक भाषा के बुनियादी मानकों के अनुरूप।'
+    },
+    {
+        id: 'isl-daily-food',
+        category: 'daily',
+        titleEn: 'ISL Food / Eat (ISLRTC)',
+        titleHi: 'ISL खाना / भोजन (ISLRTC मानक)',
+        descEn: 'Tap fingertips gently toward the mouth indicating eating action per ISLRTC guidelines.',
+        hiDescEn: 'ISLRTC दिशानिर्देशों के अनुसार, खाने की क्रिया दर्शाते हुए उंगलियों को मुंह की ओर लाएं।',
+        grade: 'ISL Everyday Communication',
+        hiGrade: 'ISL दैनिक संवाद',
+        educatorNote: 'Pairs well with midday meal and snack-time routines.',
+        hiEducatorNote: 'मध्याह्न भोजन और नाश्ते की दिनचर्या के साथ आसानी से जुड़ता है।'
+    },
+    {
+        id: 'isl-daily-help',
+        category: 'daily',
+        titleEn: 'ISL Help (ISLRTC)',
+        titleHi: 'ISL मदद (ISLRTC मानक)',
+        descEn: 'Support one hand with the other and move forward as a cooperative gesture per ISLRTC.',
+        hiDescEn: 'ISLRTC के अनुसार, एक हाथ से दूसरे को सहारा देते हुए आगे की ओर सहयोग का संकेत दें।',
+        grade: 'ISL Classroom Support',
+        hiGrade: 'ISL कक्षा सहायता',
+        educatorNote: 'Encourages peer support in inclusive Indian classrooms.',
+        hiEducatorNote: 'समावेशी भारतीय कक्षाओं में सहपाठी सहायता को बढ़ावा देता है।'
+    },
+    {
+        id: 'isl-daily-thank-you',
+        category: 'daily',
+        titleEn: 'ISL Thank You (ISLRTC)',
+        titleHi: 'ISL धन्यवाद (ISLRTC मानक)',
+        descEn: 'Perform a polite outward palm movement from near the chin/chest per ISLRTC etiquette.',
+        hiDescEn: 'ISLRTC शिष्टाचार के अनुसार, ठोड़ी या सीने के पास से बाहर की ओर विनम्र गति करें।',
+        grade: 'ISL Social Etiquette',
+        hiGrade: 'ISL सामाजिक शिष्टाचार',
+        educatorNote: 'Reinforce daily gratitude habits with consistent facial expression.',
+        hiEducatorNote: 'नियमित चेहरे के भाव के साथ रोज़ाना आभार की आदत पक्की करें।'
+    },
+    {
+        id: 'isl-daily-please',
+        category: 'daily',
+        titleEn: 'ISL Please (ISLRTC)',
+        titleHi: 'ISL कृपया (ISLRTC मानक)',
+        descEn: 'Use a respectful request gesture near the chest/hand aligned with ISLRTC norms.',
+        hiDescEn: 'ISLRTC मानदंडों के अनुरूप, अनुरोध दर्शाने वाला विनम्र संकेत करें।',
+        grade: 'ISL Social Etiquette',
+        hiGrade: 'ISL सामाजिक शिष्टाचार',
+        educatorNote: 'Useful before requesting teacher feedback or shared materials.',
+        hiEducatorNote: 'शिक्षक से प्रतिक्रिया या साझा सामग्री मांगने से पहले उपयोगी है।'
+    },
+    {
+        id: 'isl-daily-yes',
+        category: 'daily',
+        titleEn: 'ISL Yes (ISLRTC)',
+        titleHi: 'ISL हाँ (ISLRTC मानक)',
+        descEn: 'Give a clear affirmative hand/wrist nod aligned with ISLRTC communication standards.',
+        hiDescEn: 'ISLRTC संवाद मानकों के अनुसार, स्पष्ट स्वीकृति वाला हाथ या कलाई का संकेत दें।',
+        grade: 'ISL Everyday Communication',
+        hiGrade: 'ISL दैनिक संवाद',
+        educatorNote: 'Note that ISL questions often pair with non-manual markers like eyebrows.',
+        hiEducatorNote: 'ध्यान रखें कि ISL में प्रश्नों के साथ भौहों जैसे गैर-मैन्युअल संकेत भी जुड़ते हैं。'
+    },
+    {
+        id: 'isl-daily-no',
+        category: 'daily',
+        titleEn: 'ISL No (ISLRTC)',
+        titleHi: 'ISL नहीं (ISLRTC मानक)',
+        descEn: 'Use a clear denial motion with the hand/fingers per ISLRTC standards.',
+        hiDescEn: 'ISLRTC मानकों के अनुसार, अस्वीकृति दर्शाने वाली स्पष्ट हाथ की गति करें।',
+        grade: 'ISL Everyday Communication',
+        hiGrade: 'ISL दैनिक संवाद',
+        educatorNote: 'Keep tone calm and matter-of-fact during classroom corrections.',
+        hiEducatorNote: 'कक्षा में सुधार के दौरान मुद्रा शांत और स्पष्ट रखें।'
+    },
+    {
+        id: 'isl-daily-toilet',
+        category: 'daily',
+        titleEn: 'ISL Toilet / Restroom (ISLRTC)',
+        titleHi: 'ISL शौचालय (ISLRTC मानक)',
+        descEn: 'Indicate restroom need using the standard ISLRTC classroom reference gesture.',
+        hiDescEn: 'ISLRTC कक्षा संदर्भ के अनुसार शौचालय की आवश्यकता का संकेत दें।',
+        grade: 'ISL Everyday Communication',
+        hiGrade: 'ISL दैनिक संवाद',
+        educatorNote: 'Ensure every student can access this sign without hesitation.',
+        hiEducatorNote: 'सुनिश्चित करें कि हर छात्र बिना झिझक इस संकेत का उपयोग कर सके।'
+    },
+    {
+        id: 'isl-daily-stop',
+        category: 'daily',
+        titleEn: 'ISL Stop (ISLRTC)',
+        titleHi: 'ISL रुकें (ISLRTC मानक)',
+        descEn: 'Hold a firm stop hand placement aligned with ISLRTC safety and classroom cues.',
+        hiDescEn: 'ISLRTC सुरक्षा और कक्षा संकेतों के अनुरूप रुकने की स्पष्ट मुद्रा बनाएं।',
+        grade: 'ISL Classroom Management',
+        hiGrade: 'ISL कक्षा प्रबंधन',
+        educatorNote: 'Helpful for hallway safety and group transitions.',
+        hiEducatorNote: 'कॉरिडोर की सुरक्षा और समूह बदलाव के लिए उपयोगी है।'
+    },
+    {
+        id: 'isl-daily-home',
+        category: 'daily',
+        titleEn: 'ISL Home (ISLRTC)',
+        titleHi: 'ISL घर (ISLRTC मानक)',
+        descEn: 'Represent home/house using the ISLRTC standard daily-life reference.',
+        hiDescEn: 'ISLRTC दैनिक जीवन संदर्भ के अनुसार घर का संकेत प्रस्तुत करें।',
+        grade: 'ISL Everyday Communication',
+        hiGrade: 'ISL दैनिक संवाद',
+        educatorNote: 'Works well for homework reminders and dispersal routines.',
+        hiEducatorNote: 'होमवर्क याद दिलाने और छुट्टी की दिनचर्या के लिए उपयुक्त है।'
+    }
+
 ];
 
 let currentMode = 'asl';
