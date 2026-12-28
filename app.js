@@ -365,8 +365,7 @@ const aslUniversalData = [
         hiGrade: 'द्विभाषी साक्षरता - व्यंजन',
         educatorNote: 'Useful for two-letter Hindi words like मन or मत.',
         hiEducatorNote: 'मन या मत जैसे दो अक्षर के हिंदी शब्दों में उपयोगी है।'
-    }
-
+    },
 ];
 
 const islOfficialData = [
@@ -889,7 +888,8 @@ const islOfficialData = [
         hiGrade: 'ISL दैनिक संवाद',
         educatorNote: 'Works well for homework reminders and dispersal routines.',
         hiEducatorNote: 'होमवर्क याद दिलाने और छुट्टी की दिनचर्या के लिए उपयुक्त है।'
-    } 
+    },
+  
 ]; 
 
 let currentMode = 'asl';
