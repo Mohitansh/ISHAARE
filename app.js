@@ -889,7 +889,104 @@ const islOfficialData = [
         educatorNote: 'Works well for homework reminders and dispersal routines.',
         hiEducatorNote: 'होमवर्क याद दिलाने और छुट्टी की दिनचर्या के लिए उपयुक्त है।'
     },
-  
+  // --- ISL OFFICIAL (ISLRTC) HINDI VARNMALA: SWAR & VYANJAN (ENGLISH + HINDI) ---
+    {
+        id: 'isl-hindi-a',
+        category: 'hindi',
+        titleEn: 'ISL Vowel - अ (ISLRTC)',
+        titleHi: 'ISL स्वर - अ (ISLRTC मानक)',
+        descEn: 'Standard Hindi vowel "A" (अ) reference aligned with ISLRTC inclusive classroom modules.',
+        hiDescEn: 'ISLRTC समावेशी कक्षा मॉड्यूल के अनुरूप हिंदी स्वर "अ" का मानक संदर्भ।',
+        grade: 'ISL Foundation - Varnmala',
+        hiGrade: 'ISL फाउंडेशन - वर्णमाला',
+        educatorNote: 'Connects Devanagari vowel recognition with official ISL training.',
+        hiEducatorNote: 'देवनागरी स्वर पहचान को आधिकारिक ISL प्रशिक्षण से जोड़ता है।'
+    },
+    {
+        id: 'isl-hindi-aa',
+        category: 'hindi',
+        titleEn: 'ISL Vowel - आ (ISLRTC)',
+        titleHi: 'ISL स्वर - आ (ISLRTC मानक)',
+        descEn: 'Long Hindi vowel "Aa" (आ) classroom reference per ISLRTC literacy guidance.',
+        hiDescEn: 'ISLRTC साक्षरता मार्गदर्शन के अनुसार दीर्घ स्वर "आ" का कक्षा संदर्भ।',
+        grade: 'ISL Foundation - Varnmala',
+        hiGrade: 'ISL फाउंडेशन - वर्णमाला',
+        educatorNote: 'Contrast with अ during matra introduction.',
+        hiEducatorNote: 'मात्रा परिचय के समय अ के साथ अंतर स्पष्ट करें।'
+    },
+    {
+        id: 'isl-hindi-i',
+        category: 'hindi',
+        titleEn: 'ISL Vowels - इ / ई (ISLRTC)',
+        titleHi: 'ISL स्वर - इ / ई (ISLRTC मानक)',
+        descEn: 'Short and long "I" vowel references for Hindi-medium inclusive classrooms.',
+        hiDescEn: 'हिंदी माध्यम की समावेशी कक्षाओं के लिए इ और ई स्वर संदर्भ।',
+        grade: 'ISL Foundation - Varnmala',
+        hiGrade: 'ISL फाउंडेशन - वर्णमाला',
+        educatorNote: 'Helpful before introducing इ/ई matra reading sheets.',
+        hiEducatorNote: 'इ/ई मात्रा के पठन पत्रक शुरू करने से पहले उपयोगी है।'
+    },
+    {
+        id: 'isl-hindi-u',
+        category: 'hindi',
+        titleEn: 'ISL Vowels - उ / ऊ (ISLRTC)',
+        titleHi: 'ISL स्वर - उ / ऊ (ISLRTC मानक)',
+        descEn: 'Rounded Hindi vowel "U / Oo" references following ISLRTC foundation norms.',
+        hiDescEn: 'ISLRTC आधारभूत मानदंडों के अनुसार उ / ऊ स्वर संदर्भ।',
+        grade: 'ISL Foundation - Varnmala',
+        hiGrade: 'ISL फाउंडेशन - वर्णमाला',
+        educatorNote: 'Pair with picture cards for early vocabulary building.',
+        hiEducatorNote: 'शुरुआती शब्दावली निर्माण के लिए चित्र कार्ड के साथ जोड़ें।'
+    },
+    {
+        id: 'isl-hindi-ka',
+        category: 'hindi',
+        titleEn: 'ISL Consonant - क (ISLRTC)',
+        titleHi: 'ISL व्यंजन - क (ISLRTC मानक)',
+        descEn: 'Core Devanagari consonant "Ka" (क) entry for ISLRTC-aligned Indian classrooms.',
+        hiDescEn: 'ISLRTC के अनुरूप भारतीय कक्षाओं के लिए देवनागरी व्यंजन "क" प्रविष्टि।',
+        grade: 'ISL Foundation - Varnmala',
+        hiGrade: 'ISL फाउंडेशन - वर्णमाला',
+        educatorNote: 'Anchor entry for Ka-varga drills in special education.',
+        hiEducatorNote: 'विशेष शिक्षा में क-वर्ग अभ्यास के लिए मुख्य प्रविष्टि।'
+    },
+    {
+        id: 'isl-hindi-kha',
+        category: 'hindi',
+        titleEn: 'ISL Consonant - ख (ISLRTC)',
+        titleHi: 'ISL व्यंजन - ख (ISLRTC मानक)',
+        descEn: 'Consonant "Kha" (ख) classroom reference aligned with ISLRTC literacy modules.',
+        hiDescEn: 'ISLRTC साक्षरता मॉड्यूल के अनुरूप व्यंजन "ख" का कक्षा संदर्भ।',
+        grade: 'ISL Foundation - Varnmala',
+        hiGrade: 'ISL फाउंडेशन - वर्णमाला',
+        educatorNote: 'Practice alongside क and ग for clear discrimination.',
+        hiEducatorNote: 'स्पष्ट पहचान के लिए क और ग के साथ अभ्यास कराएं।'
+    },
+    {
+        id: 'isl-hindi-ga',
+        category: 'hindi',
+        titleEn: 'ISL Consonant - ग (ISLRTC)',
+        titleHi: 'ISL व्यंजन - ग (ISLRTC मानक)',
+        descEn: 'Consonant "Ga" (ग) reference entry for bilingual Hindi/English ISL teaching.',
+        hiDescEn: 'द्विभाषी हिंदी/अंग्रेजी ISL शिक्षण के लिए व्यंजन "ग" संदर्भ।',
+        grade: 'ISL Foundation - Varnmala',
+        hiGrade: 'ISL फाउंडेशन - वर्णमाला',
+        educatorNote: 'Useful for early word building like घर or गमला.',
+        hiEducatorNote: 'घर या गमला जैसे शुरुआती शब्द निर्माण में उपयोगी है।'
+    },
+    {
+        id: 'isl-hindi-ma',
+        category: 'hindi',
+        titleEn: 'ISL Consonant - म (ISLRTC)',
+        titleHi: 'ISL व्यंजन - म (ISLRTC मानक)',
+        descEn: 'Consonant "Ma" (म) reference entry for Indian Sign Language learners.',
+        hiDescEn: 'भारतीय सांकेतिक भाषा के शिक्षार्थियों के लिए व्यंजन "म" संदर्भ।',
+        grade: 'ISL Foundation - Varnmala',
+        hiGrade: 'ISL फाउंडेशन - वर्णमाला',
+        educatorNote: 'Supports syllable blending in primary inclusive classes.',
+        hiEducatorNote: 'प्राथमिक समावेशी कक्षाओं में अक्षर जोड़ने के अभ्यास में सहायक।'
+    }
+
 ]; 
 
 let currentMode = 'asl';
