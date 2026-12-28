@@ -549,8 +549,7 @@ const islOfficialData = [
         hiGrade: 'ISL संख्यात्मकता स्तर 1',
         educatorNote: 'Marks completion of the first decade in classroom counting drills.',
         hiEducatorNote: 'कक्षा के गिनती अभ्यास में पहले दहाई चक्र को पूरा करता है।'
-    }
-
+    } 
 ];
 
 let currentMode = 'asl';
