@@ -428,7 +428,8 @@ const islOfficialData = [
         hiGrade: 'ISL स्तर 1 - बुनियादी आकृतियाँ',
         educatorNote: 'Guide learners through each turn of the zig-zag stroke clearly.',
         hiEducatorNote: 'शिक्षार्थियों को ज़िग-ज़ैग के हर मोड़ को स्पष्ट रूप से दिखाएं।'
-    }
+    },
+  
 ];
 
 let currentMode = 'asl';
