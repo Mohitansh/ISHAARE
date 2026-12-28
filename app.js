@@ -366,6 +366,103 @@ const aslUniversalData = [
         educatorNote: 'Useful for two-letter Hindi words like मन or मत.',
         hiEducatorNote: 'मन या मत जैसे दो अक्षर के हिंदी शब्दों में उपयोगी है।'
     },
+  // --- ASL EMOTIONS: CLASSROOM FEELINGS (ENGLISH + HINDI) ---
+    {
+        id: 'asl-emotion-happy',
+        category: 'emotions',
+        titleEn: 'Happy',
+        titleHi: 'खुश',
+        descEn: 'Brush open palms upward against the chest twice in a bright, steady motion.',
+        hiDescEn: 'खुली हथेलियों को सीने के सामने दो बार ऊपर की ओर हल्के से ब्रश करें।',
+        grade: 'Grade 1-4 - Emotional Literacy',
+        hiGrade: 'कक्षा 1-4 - भावनात्मक साक्षरता',
+        educatorNote: 'Pair with a natural smile so learners connect facial expression with the sign.',
+        hiEducatorNote: 'स्वाभाविक मुस्कान के साथ दिखाएं ताकि छात्र भाव और संकेत दोनों को जोड़ सकें।'
+    },
+    {
+        id: 'asl-emotion-sad',
+        category: 'emotions',
+        titleEn: 'Sad',
+        titleHi: 'उदास',
+        descEn: 'Place open palms in front of the face and draw them slowly downward along the cheeks.',
+        hiDescEn: 'खुली हथेलियों को चेहरे के सामने रखें और गालों के साथ धीरे-धीरे नीचे की ओर खींचें।',
+        grade: 'Grade 1-4 - Emotional Literacy',
+        hiGrade: 'कक्षा 1-4 - भावनात्मक साक्षरता',
+        educatorNote: 'Helpful for check-in circles when students need gentle support.',
+        hiEducatorNote: 'मॉर्निंग चेक-इन में उपयोगी है जब किसी छात्र को संवेदनशील सहारे की जरूरत हो।'
+    },
+    {
+        id: 'asl-emotion-angry',
+        category: 'emotions',
+        titleEn: 'Angry',
+        titleHi: 'गुस्सा',
+        descEn: 'Form a claw handshape in front of the face and pull it outward with firm tension.',
+        hiDescEn: 'चेहरे के सामने पंजे जैसी आकृति बनाएं और दृढ़ता से बाहर की ओर खींचें।',
+        grade: 'Grade 1-5 - Self-Regulation',
+        hiGrade: 'कक्षा 1-5 - आत्म-नियंत्रण',
+        educatorNote: 'Teach alongside calm-down cues so learners can name frustration safely.',
+        hiEducatorNote: 'शांत होने के तरीकों के साथ सिखाएं ताकि बच्चे नाराजगी सुरक्षित रूप से बता सकें।'
+    },
+    {
+        id: 'asl-emotion-scared',
+        category: 'emotions',
+        titleEn: 'Scared / Afraid',
+        titleHi: 'डरा हुआ',
+        descEn: 'Hold both hands in front of the chest with fingers spread and pull them slightly inward.',
+        hiDescEn: 'उंगलियां फैलाकर दोनों हाथों को सीने के आगे रखें और हल्का अंदर की ओर खींचें।',
+        grade: 'Grade 1-5 - Emotional Literacy',
+        hiGrade: 'कक्षा 1-5 - भावनात्मक साक्षरता',
+        educatorNote: 'Useful during fire drills, new tasks, or loud classroom transitions.',
+        hiEducatorNote: 'नए काम, ड्रिल या शोरगुल वाले बदलाव के समय भावना पहचानने में मदद करता है।'
+    },
+    {
+        id: 'asl-emotion-tired',
+        category: 'emotions',
+        titleEn: 'Tired',
+        titleHi: 'थका हुआ',
+        descEn: 'Place bent hands on the chest with fingertips pointing down and let them droop gently.',
+        hiDescEn: 'मुड़ी हुई हथेलियों को सीने पर रखें और उंगलियों को नीचे की ओर ढीला छोड़ें।',
+        grade: 'Grade 1-4 - Daily Check-Ins',
+        hiGrade: 'कक्षा 1-4 - दैनिक स्थिति',
+        educatorNote: 'Lets students signal fatigue before meltdowns or off-task behavior.',
+        hiEducatorNote: 'छात्रों को थकान बताने का सीधा माध्यम देता है।'
+    },
+    {
+        id: 'asl-emotion-confused',
+        category: 'emotions',
+        titleEn: 'Confused',
+        titleHi: 'भ्रमित / उलझन में',
+        descEn: 'Hold one open hand near the forehead with fingers curved and twist it slightly back and forth.',
+        hiDescEn: 'माथे के पास एक खुली हथेली रखें और हल्के से आगे-पीछे घुमाएं।',
+        grade: 'Grade 2-6 - Classroom Feedback',
+        hiGrade: 'कक्षा 2-6 - कक्षा प्रतिक्रिया',
+        educatorNote: 'Great formative check-in so students can ask for a re-explanation.',
+        hiEducatorNote: 'शिक्षक को तुरंत संकेत मिलता है कि किसी विषय को दोबारा समझाने की जरूरत है।'
+    },
+    {
+        id: 'asl-emotion-excited',
+        category: 'emotions',
+        titleEn: 'Excited',
+        titleHi: 'उत्साहित',
+        descEn: 'Brush both open palms alternately up the chest in quick, energetic movements.',
+        hiDescEn: 'दोनों खुली हथेलियों से सीने पर बारी-बारी से तेज़ और ऊर्जावान गति करें।',
+        grade: 'Grade 1-5 - Emotional Literacy',
+        hiGrade: 'कक्षा 1-5 - भावनात्मक साक्षरता',
+        educatorNote: 'Contrast pace with Happy so learners notice energy differences.',
+        hiEducatorNote: 'खुश (Happy) की तुलना में गति का अंतर दिखाएं ताकि ऊर्जा का फर्क समझ आए।'
+    },
+    {
+        id: 'asl-emotion-calm',
+        category: 'emotions',
+        titleEn: 'Calm / Peaceful',
+        titleHi: 'शांत',
+        descEn: 'Hold both open palms facing down at chest height and lower them smoothly.',
+        hiDescEn: 'दोनों खुली हथेलियों को सीने की ऊंचाई पर नीचे की ओर रखें और सहजता से नीचे लाएं।',
+        grade: 'Grade 1-6 - Self-Regulation',
+        hiGrade: 'कक्षा 1-6 - आत्म-नियंत्रण',
+        educatorNote: 'Works well as a group reset cue after recess or tests.',
+        hiEducatorNote: 'ब्रेक या परीक्षा के बाद पूरी कक्षा को शांत करने के लिए प्रभावी है।'
+    },
 ];
 
 const islOfficialData = [
@@ -986,6 +1083,103 @@ const islOfficialData = [
         educatorNote: 'Supports syllable blending in primary inclusive classes.',
         hiEducatorNote: 'प्राथमिक समावेशी कक्षाओं में अक्षर जोड़ने के अभ्यास में सहायक।'
     },
+  // --- ISL OFFICIAL (ISLRTC) EMOTIONS: CLASSROOM FEELINGS (ENGLISH + HINDI) ---
+    {
+        id: 'isl-emotion-happy',
+        category: 'emotions',
+        titleEn: 'ISL Happy (ISLRTC)',
+        titleHi: 'ISL खुश (ISLRTC मानक)',
+        descEn: 'Express happiness near the chest/face with a bright, open gesture aligned with ISLRTC norms.',
+        hiDescEn: 'ISLRTC मानदंडों के अनुरूप, चेहरे या सीने के पास प्रसन्नता दर्शाने वाला खुला संकेत करें।',
+        grade: 'ISL Emotional Literacy',
+        hiGrade: 'ISL भावनात्मक साक्षरता',
+        educatorNote: 'Encourage consistent eye contact and matching facial expression.',
+        hiEducatorNote: 'सही नेत्र संपर्क और चेहरे के भाव के साथ अभ्यास कराएं।'
+    },
+    {
+        id: 'isl-emotion-sad',
+        category: 'emotions',
+        titleEn: 'ISL Sad (ISLRTC)',
+        titleHi: 'ISL उदास (ISLRTC मानक)',
+        descEn: 'Convey sadness with a downward hand movement near the face per ISLRTC guidance.',
+        hiDescEn: 'ISLRTC मार्गदर्शन के अनुसार, चेहरे के पास नीचे की ओर हाथ ले जाकर उदासी दिखाएं।',
+        grade: 'ISL Emotional Literacy',
+        hiGrade: 'ISL भावनात्मक साक्षरता',
+        educatorNote: 'Use in empathy-building stories and counseling check-ins.',
+        hiEducatorNote: 'सहानुभूति वाली कहानियों और परामर्श संवाद में उपयोगी है।'
+    },
+    {
+        id: 'isl-emotion-angry',
+        category: 'emotions',
+        titleEn: 'ISL Angry (ISLRTC)',
+        titleHi: 'ISL गुस्सा (ISLRTC मानक)',
+        descEn: 'Indicate anger using a firm, controlled gesture aligned with ISLRTC classroom standards.',
+        hiDescEn: 'ISLRTC कक्षा मानकों के अनुरूप, दृढ़ और नियंत्रित मुद्रा से क्रोध दर्शाएं।',
+        grade: 'ISL Self-Regulation',
+        hiGrade: 'ISL आत्म-नियंत्रण',
+        educatorNote: 'Helps learners distinguish naming anger from acting out aggressively.',
+        hiEducatorNote: 'छात्रों को गुस्सा बताने और आक्रामक व्यवहार के बीच अंतर सिखाता है।'
+    },
+    {
+        id: 'isl-emotion-scared',
+        category: 'emotions',
+        titleEn: 'ISL Scared / Afraid (ISLRTC)',
+        titleHi: 'ISL डरा हुआ (ISLRTC मानक)',
+        descEn: 'Represent fear or startled reaction using ISLRTC-aligned hand and facial cues.',
+        hiDescEn: 'ISLRTC के अनुरूप हाथ और चेहरे के संकेतों से डर या चौंकने की भावना दिखाएं।',
+        grade: 'ISL Emotional Literacy',
+        hiGrade: 'ISL भावनात्मक साक्षरता',
+        educatorNote: 'Check comfort level before using in role-play activities.',
+        hiEducatorNote: 'भूमिका-निर्वाह गतिविधियों से पहले छात्रों की सहजता जांच लें।'
+    },
+    {
+        id: 'isl-emotion-tired',
+        category: 'emotions',
+        titleEn: 'ISL Tired (ISLRTC)',
+        titleHi: 'ISL थका हुआ (ISLRTC मानक)',
+        descEn: 'Show fatigue or low energy following ISLRTC everyday classroom conventions.',
+        hiDescEn: 'ISLRTC की दैनिक कक्षा परंपरा के अनुसार थकान या कम ऊर्जा का संकेत दें।',
+        grade: 'ISL Daily Check-Ins',
+        hiGrade: 'ISL दैनिक स्थिति',
+        educatorNote: 'Useful during afternoon periods to pace seatwork.',
+        hiEducatorNote: 'दोपहर के पीरियड में कार्य की गति तय करने के लिए उपयोगी है।'
+    },
+    {
+        id: 'isl-emotion-confused',
+        category: 'emotions',
+        titleEn: 'ISL Confused (ISLRTC)',
+        titleHi: 'ISL भ्रमित / उलझन में (ISLRTC मानक)',
+        descEn: 'Signal uncertainty or confusion near the head per ISLRTC communication norms.',
+        hiDescEn: 'ISLRTC संवाद मानकों के अनुसार सिर के पास उलझन या असमंजस का संकेत दें।',
+        grade: 'ISL Classroom Feedback',
+        hiGrade: 'ISL कक्षा प्रतिक्रिया',
+        educatorNote: 'Encourages students to raise a non-verbal question cue in class.',
+        hiEducatorNote: 'कक्षा में बिना बोले प्रश्न पूछने की आदत को बढ़ावा देता है।'
+    },
+    {
+        id: 'isl-emotion-excited',
+        category: 'emotions',
+        titleEn: 'ISL Excited (ISLRTC)',
+        titleHi: 'ISL उत्साहित (ISLRTC मानक)',
+        descEn: 'Express high enthusiasm with lively movement aligned with ISLRTC guidance.',
+        hiDescEn: 'ISLRTC मार्गदर्शन के अनुसार सजीव गति के साथ उत्साह व्यक्त करें।',
+        grade: 'ISL Emotional Literacy',
+        hiGrade: 'ISL भावनात्मक साक्षरता',
+        educatorNote: 'Great for sports days, art activities, and group milestones.',
+        hiEducatorNote: 'खेल दिवस, कला गतिविधियों और समूह उपलब्धियों के लिए उपयुक्त है।'
+    },
+    {
+        id: 'isl-emotion-calm',
+        category: 'emotions',
+        titleEn: 'ISL Calm / Peaceful (ISLRTC)',
+        titleHi: 'ISL शांत (ISLRTC मानक)',
+        descEn: 'Indicate calm or settling down using steady ISLRTC classroom cues.',
+        hiDescEn: 'ISLRTC कक्षा संकेतों के अनुसार स्थिर मुद्रा से शांति या सहजता दिखाएं।',
+        grade: 'ISL Self-Regulation',
+        hiGrade: 'ISL आत्म-नियंत्रण',
+        educatorNote: 'Pair with breathing pauses during inclusive mindfulness minutes.',
+        hiEducatorNote: 'समावेशी ध्यान के पलों में श्वास विराम के साथ जोड़ें।'
+    }, 
 ]; 
 
 let currentMode = 'asl';
