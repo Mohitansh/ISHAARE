@@ -27,7 +27,128 @@ const aslUniversalData = [
     { id: 'asl-x', category: 'alphabet', titleEn: 'Letter X', titleHi: 'वर्ण X', descEn: 'Hook index finger inward like a bent hook.', hiDescEn: 'Index finger ko hook ki tarah modein.', grade: 'Grade 1 - Early Literacy', hiGrade: 'कक्षा 1 - शुरुआती साक्षरता', educatorNote: 'Pirate hook gesture.', hiEducatorNote: 'Pirate hook jaisa.' },
     { id: 'asl-y', category: 'alphabet', titleEn: 'Letter Y', titleHi: 'वर्ण Y', descEn: 'Extend thumb and pinky outward to sides.', hiDescEn: 'Angutha aur pinky side mein bahar.', grade: 'Grade 1 - Early Literacy', hiGrade: 'कक्षा 1 - शुरुआती साक्षरता', educatorNote: 'Used for cool or phone sign.', hiEducatorNote: 'Phone sign jaisa.' },
     { id: 'asl-z', category: 'alphabet', titleEn: 'Letter Z', titleHi: 'वर्ण Z', descEn: 'Point index and trace zig-zag shape of Z.', hiDescEn: 'Hawa mein Z ka zig-zag banayein.', grade: 'Grade 1 - Early Literacy', hiGrade: 'कक्षा 1 - शुरुआती साक्षरता', educatorNote: 'Motion sign tracing path.', hiEducatorNote: 'Motion sign hai.' },
-  
+  // --- ASL COUNTING: 1 TO 10 (ENGLISH + HINDI) ---
+    {
+        id: 'asl-count-1',
+        category: 'counting',
+        titleEn: 'Number 1',
+        titleHi: 'संख्या 1 (एक)',
+        descEn: 'Hold hand up with the index finger pointing straight up and palm facing inward.',
+        hiDescEn: 'तर्जनी (index finger) को सीधा ऊपर रखें और हथेली को अंदर की ओर रखें।',
+        grade: 'Grade 1 - Basic Numeracy',
+        hiGrade: 'कक्षा 1 - बुनियादी संख्या ज्ञान',
+        educatorNote: 'Keep the remaining fingers folded neatly into the palm.',
+        hiEducatorNote: 'बाकी उंगलियों को हथेली में साफ तरीके से मोड़कर रखें।'
+    },
+    {
+        id: 'asl-count-2',
+        category: 'counting',
+        titleEn: 'Number 2',
+        titleHi: 'संख्या 2 (दो)',
+        descEn: 'Extend the index and middle fingers straight up with palm facing inward.',
+        hiDescEn: 'तर्जनी और मध्यमा को सीधा ऊपर फैलाएं और हथेली अंदर की ओर रखें।',
+        grade: 'Grade 1 - Basic Numeracy',
+        hiGrade: 'कक्षा 1 - बुनियादी संख्या ज्ञान',
+        educatorNote: 'Ensure the thumb stays folded over the ring and pinky fingers.',
+        hiEducatorNote: 'ध्यान रखें कि अंगूठा अनामिका और छोटी उंगली पर मुड़ा रहे।'
+    },
+    {
+        id: 'asl-count-3',
+        category: 'counting',
+        titleEn: 'Number 3',
+        titleHi: 'संख्या 3 (तीन)',
+        descEn: 'Extend the thumb, index, and middle fingers upward while folding the ring and pinky fingers.',
+        hiDescEn: 'अंगूठे, तर्जनी और मध्यमा को ऊपर फैलाएं और अनामिका व छोटी उंगली को मोड़ दें।',
+        grade: 'Grade 1 - Basic Numeracy',
+        hiGrade: 'कक्षा 1 - बुनियादी संख्या ज्ञान',
+        educatorNote: 'Contrast with ASL Letter W so students learn thumb inclusion for numbers.',
+        hiEducatorNote: 'ASL के W अक्षर से अंतर दिखाएं ताकि बच्चे गिनती में अंगूठे का उपयोग समझें।'
+    },
+    {
+        id: 'asl-count-4',
+        category: 'counting',
+        titleEn: 'Number 4',
+        titleHi: 'संख्या 4 (चार)',
+        descEn: 'Extend all four fingers straight up and slightly apart with the thumb folded across the palm.',
+        hiDescEn: 'चारों उंगलियों को सीधा ऊपर थोड़ा फैलाकर रखें और अंगूठे को हथेली पर मोड़ें।',
+        grade: 'Grade 1 - Basic Numeracy',
+        hiGrade: 'कक्षा 1 - बुनियादी संख्या ज्ञान',
+        educatorNote: 'Keep palm facing outward or slightly angled for clear counting.',
+        hiEducatorNote: 'स्पष्ट गिनती के लिए हथेली बाहर या हल्के कोण पर रखें।'
+    },
+    {
+        id: 'asl-count-5',
+        category: 'counting',
+        titleEn: 'Number 5',
+        titleHi: 'संख्या 5 (पांच)',
+        descEn: 'Spread all five digits—thumb and four fingers—open with palm facing outward.',
+        hiDescEn: 'अंगूठे सहित सभी पांचों उंगलियों को खुला फैलाएं और हथेली बाहर रखें।',
+        grade: 'Grade 1 - Basic Numeracy',
+        hiGrade: 'कक्षा 1 - बुनियादी संख्या ज्ञान',
+        educatorNote: 'Great anchor sign for base-10 classroom grouping activities.',
+        hiEducatorNote: 'कक्षा में बेस-10 समूह बनाने की गतिविधियों के लिए अच्छा आधार संकेत है।'
+    },
+    {
+        id: 'asl-count-6',
+        category: 'counting',
+        titleEn: 'Number 6',
+        titleHi: 'संख्या 6 (छह)',
+        descEn: 'Touch the tip of the pinky finger to the thumb tip while keeping index, middle, and ring fingers up.',
+        hiDescEn: 'छोटी उंगली के सिरे को अंगूठे से मिलाएं और तर्जनी, मध्यमा व अनामिका को ऊपर रखें।',
+        grade: 'Grade 1 - Basic Numeracy',
+        hiGrade: 'कक्षा 1 - बुनियादी संख्या ज्ञान',
+        educatorNote: 'ASL numbers 6 to 9 pair the thumb with one finger at a time.',
+        hiEducatorNote: 'ASL में 6 से 9 तक अंगूठा बारी-बारी से एक उंगली से जुड़ता है।'
+    },
+    {
+        id: 'asl-count-7',
+        category: 'counting',
+        titleEn: 'Number 7',
+        titleHi: 'संख्या 7 (सात)',
+        descEn: 'Touch the tip of the ring finger to the thumb tip with the other three fingers extended up.',
+        hiDescEn: 'अनामिका (ring finger) के सिरे को अंगूठे से मिलाएं और बाकी तीन उंगलियां ऊपर रखें।',
+        grade: 'Grade 1 - Basic Numeracy',
+        hiGrade: 'कक्षा 1 - बुनियादी संख्या ज्ञान',
+        educatorNote: 'Verify the pinky stays extended so it is not confused with 6.',
+        hiEducatorNote: 'जांचें कि छोटी उंगली ऊपर रहे ताकि 6 से भ्रम न हो।'
+    },
+    {
+        id: 'asl-count-8',
+        category: 'counting',
+        titleEn: 'Number 8',
+        titleHi: 'संख्या 8 (आठ)',
+        descEn: 'Touch the tip of the middle finger to the thumb tip with index, ring, and pinky extended.',
+        hiDescEn: 'मध्यमा के सिरे को अंगूठे से मिलाएं और तर्जनी, अनामिका व छोटी उंगली ऊपर रखें।',
+        grade: 'Grade 1 - Basic Numeracy',
+        hiGrade: 'कक्षा 1 - बुनियादी संख्या ज्ञान',
+        educatorNote: 'Practice slow finger-to-thumb transitions for fine motor control.',
+        hiEducatorNote: 'सूक्ष्म मोटर नियंत्रण के लिए उंगली-अंगूठा बदलाव का धीमा अभ्यास करें।'
+    },
+    {
+        id: 'asl-count-9',
+        category: 'counting',
+        titleEn: 'Number 9',
+        titleHi: 'संख्या 9 (नौ)',
+        descEn: 'Touch the tip of the index finger to the thumb tip while keeping the other three fingers up.',
+        hiDescEn: 'तर्जनी के सिरे को अंगूठे से मिलाएं और बाकी तीन उंगलियां ऊपर खुली रखें।',
+        grade: 'Grade 1 - Basic Numeracy',
+        hiGrade: 'कक्षा 1 - बुनियादी संख्या ज्ञान',
+        educatorNote: 'Contrast with ASL Letter F by keeping palm oriented clearly for counting.',
+        hiEducatorNote: 'ASL के F अक्षर से अलग दिखाने के लिए गिनती में हथेली की दिशा स्पष्ट रखें।'
+    },
+    {
+        id: 'asl-count-10',
+        category: 'counting',
+        titleEn: 'Number 10',
+        titleHi: 'संख्या 10 (दस)',
+        descEn: 'Make a thumbs-up fist with the thumb pointing up and shake it gently back and forth.',
+        hiDescEn: 'अंगूठा ऊपर रखते हुए मुट्ठी बनाएं और हल्के से आगे-पीछे हिलाएं।',
+        grade: 'Grade 1 - Basic Numeracy',
+        hiGrade: 'कक्षा 1 - बुनियादी संख्या ज्ञान',
+        educatorNote: 'A small, steady wrist motion distinguishes 10 from a static thumbs-up.',
+        hiEducatorNote: 'कलाई की हल्की और स्थिर गति इसे सामान्य थम्स-अप से अलग करती है।'
+    }
+
 ];
 
 const islOfficialData = [
