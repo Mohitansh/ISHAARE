@@ -147,7 +147,129 @@ const aslUniversalData = [
         hiGrade: 'कक्षा 1 - बुनियादी संख्या ज्ञान',
         educatorNote: 'A small, steady wrist motion distinguishes 10 from a static thumbs-up.',
         hiEducatorNote: 'कलाई की हल्की और स्थिर गति इसे सामान्य थम्स-अप से अलग करती है।'
-    } 
+    },
+  // --- ASL DAILY USE: CLASSROOM & ROUTINE (ENGLISH + HINDI) ---
+    {
+        id: 'asl-daily-water',
+        category: 'daily',
+        titleEn: 'Water',
+        titleHi: 'पानी',
+        descEn: 'Form a W handshape with three extended fingers and tap the chin twice near the mouth.',
+        hiDescEn: 'तीन उंगलियों से W आकृति बनाएं और मुंह के पास ठोड़ी (chin) पर दो बार हल्का टैप करें।',
+        grade: 'Grade 1-3 - Daily Survival Vocabulary',
+        hiGrade: 'कक्षा 1-3 - दैनिक शब्दावली',
+        educatorNote: 'High-priority classroom sign so students can request water independently.',
+        hiEducatorNote: 'कक्षा का अत्यंत उपयोगी संकेत ताकि छात्र बिना हिचकिचाहट पानी मांग सकें।'
+    },
+    {
+        id: 'asl-daily-food',
+        category: 'daily',
+        titleEn: 'Food / Eat',
+        titleHi: 'खाना / भोजन',
+        descEn: 'Bring fingertips and thumb together in a flattened O shape and tap lightly against the lips.',
+        hiDescEn: 'उंगलियों के सिरों और अंगूठे को मिलाकर चपटी O आकृति बनाएं और होंठों के पास हल्का छुएं।',
+        grade: 'Grade 1-3 - Daily Survival Vocabulary',
+        hiGrade: 'कक्षा 1-3 - दैनिक शब्दावली',
+        educatorNote: 'Useful during lunch breaks and snack-time routines.',
+        hiEducatorNote: 'लंच ब्रेक और नाश्ते के समय की दिनचर्या के लिए उपयोगी है।'
+    },
+    {
+        id: 'asl-daily-help',
+        category: 'daily',
+        titleEn: 'Help',
+        titleHi: 'मदद',
+        descEn: 'Place a closed thumbs-up fist on top of a flat open palm and lift both hands slightly forward.',
+        hiDescEn: 'खुली हथेली के ऊपर अंगूठा-उठी मुट्ठी रखें और दोनों हाथों को थोड़ा आगे की ओर उठाएं।',
+        grade: 'Grade 1-4 - Classroom Support',
+        hiGrade: 'कक्षा 1-4 - कक्षा सहायता',
+        educatorNote: 'Encourages students to ask for assistance instead of getting stuck.',
+        hiEducatorNote: 'छात्रों को अटकने के बजाय मदद मांगने के लिए प्रोत्साहित करता है।'
+    },
+    {
+        id: 'asl-daily-thank-you',
+        category: 'daily',
+        titleEn: 'Thank You',
+        titleHi: 'धन्यवाद',
+        descEn: 'Touch flat fingertips near the chin or lips and sweep the hand smoothly forward and down.',
+        hiDescEn: 'ठोड़ी या होंठों के पास सपाट उंगलियां छुएं और हाथ को आगे-नीचे की ओर सहजता से ले जाएं।',
+        grade: 'Grade 1-4 - Social Etiquette',
+        hiGrade: 'कक्षा 1-4 - सामाजिक शिष्टाचार',
+        educatorNote: 'Keep movement calm and open; pair with a warm facial expression.',
+        hiEducatorNote: 'गति सहज रखें और चेहरे पर स्वाभाविक भाव बनाए रखें।'
+    },
+    {
+        id: 'asl-daily-please',
+        category: 'daily',
+        titleEn: 'Please',
+        titleHi: 'कृपया',
+        descEn: 'Place a flat open palm on the center of the chest and rub it in a gentle clockwise circle.',
+        hiDescEn: 'सीने के बीच में खुली हथेली रखें और घड़ी की दिशा में हल्के गोल घेरे में घुमाएं।',
+        grade: 'Grade 1-4 - Social Etiquette',
+        hiGrade: 'कक्षा 1-4 - सामाजिक शिष्टाचार',
+        educatorNote: 'Pair with polite requests like water, toilet, or book.',
+        hiEducatorNote: 'पानी, टॉयलेट या किताब मांगते समय इस शिष्टाचार संकेत को साथ जोड़ें।'
+    },
+    {
+        id: 'asl-daily-yes',
+        category: 'daily',
+        titleEn: 'Yes',
+        titleHi: 'हाँ',
+        descEn: 'Make an S fist and nod the wrist up and down twice like a head nod.',
+        hiDescEn: 'S मुट्ठी बनाएं और कलाई को सिर हिलाने की तरह दो बार ऊपर-नीचे झुकाएं।',
+        grade: 'Grade 1-3 - Quick Responses',
+        hiGrade: 'कक्षा 1-3 - त्वरित उत्तर',
+        educatorNote: 'Helps students answer comprehension checks quickly.',
+        hiEducatorNote: 'समझ-बूझ के सवालों का तुरंत जवाब देने में मदद करता है।'
+    },
+    {
+        id: 'asl-daily-no',
+        category: 'daily',
+        titleEn: 'No',
+        titleHi: 'नहीं',
+        descEn: 'Tap the index and middle fingers against the thumb twice in a snapping motion.',
+        hiDescEn: 'तर्जनी और मध्यमा को अंगूठे से दो बार हल्का टकराते हुए बंद करें।',
+        grade: 'Grade 1-3 - Quick Responses',
+        hiGrade: 'कक्षा 1-3 - त्वरित उत्तर',
+        educatorNote: 'Clear boundary marker for classroom choices and turn-taking.',
+        hiEducatorNote: 'विकल्प चुनने और बारी आने के स्पष्ट संकेत के रूप में उपयोगी है।'
+    },
+    {
+        id: 'asl-daily-toilet',
+        category: 'daily',
+        titleEn: 'Toilet / Restroom',
+        titleHi: 'शौचालय',
+        descEn: 'Form the letter T with the thumb between index and middle fingers and twist the wrist slightly.',
+        hiDescEn: 'तर्जनी और मध्यमा के बीच अंगूठा रखकर T बनाएं और कलाई को हल्का घुमाएं।',
+        grade: 'Grade 1-3 - Daily Survival Vocabulary',
+        hiGrade: 'कक्षा 1-3 - दैनिक शब्दावली',
+        educatorNote: 'Essential privacy-friendly sign for young learners.',
+        hiEducatorNote: 'छोटे बच्चों के लिए गोपनीयता के साथ जरूरत बताने का जरूरी संकेत।'
+    },
+    {
+        id: 'asl-daily-stop',
+        category: 'daily',
+        titleEn: 'Stop',
+        titleHi: 'रुकें',
+        descEn: 'Bring the edge of one flat hand down firmly across the open palm of the other hand.',
+        hiDescEn: 'एक खुली हथेली के किनारे को दूसरे हाथ की खुली हथेली पर स्पष्ट रूप से रोकें।',
+        grade: 'Grade 1-4 - Classroom Management',
+        hiGrade: 'कक्षा 1-4 - कक्षा प्रबंधन',
+        educatorNote: 'Useful for transitions, safety cues, and pausing group work.',
+        hiEducatorNote: 'गतिविधि बदलने, सुरक्षा और समूह कार्य रोकने के लिए प्रभावी संकेत।'
+    },
+    {
+        id: 'asl-daily-home',
+        category: 'daily',
+        titleEn: 'Home',
+        titleHi: 'घर',
+        descEn: 'Touch flattened O fingertips to the cheek near the mouth and move them back toward the ear.',
+        hiDescEn: 'मुंह के पास गाल पर चपटी O उंगलियां छुएं और कान की ओर पीछे ले जाएं।',
+        grade: 'Grade 1-4 - Daily Survival Vocabulary',
+        hiGrade: 'कक्षा 1-4 - दैनिक शब्दावली',
+        educatorNote: 'Helpful for dismissal routines and family discussions.',
+        hiEducatorNote: 'छुट्टी के समय और परिवार से जुड़ी बातचीत में उपयोगी है।'
+    }
+
 ];
 
 const islOfficialData = [
