@@ -985,8 +985,7 @@ const islOfficialData = [
         hiGrade: 'ISL फाउंडेशन - वर्णमाला',
         educatorNote: 'Supports syllable blending in primary inclusive classes.',
         hiEducatorNote: 'प्राथमिक समावेशी कक्षाओं में अक्षर जोड़ने के अभ्यास में सहायक।'
-    }
-
+    },
 ]; 
 
 let currentMode = 'asl';
