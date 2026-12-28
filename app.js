@@ -1223,9 +1223,23 @@ function renderCards() {
 
     const filtered = dataset.filter(item => {
         const matchesCategory = activeCategory === 'all' || item.category === activeCategory;
-        const titleMatch = item.titleEn.toLowerCase().includes(query) || item.titleHi.toLowerCase().includes(query);
-        const descMatch = item.descEn.toLowerCase().includes(query) || item.hiDescEn.toLowerCase().includes(query);
-        return matchesCategory && (titleMatch || descMatch);
+        if (!query) return matchesCategory;
+
+        const searchableText = [
+            item.titleEn,
+            item.titleHi,
+            item.descEn,
+            item.hiDescEn,
+            item.grade,
+            item.hiGrade,
+            item.educatorNote,
+            item.hiEducatorNote
+        ]
+            .filter(Boolean)
+            .join(' ')
+            .toLowerCase();
+
+        return matchesCategory && searchableText.includes(query);
     });
 
     if (filtered.length === 0) {
@@ -1236,7 +1250,7 @@ function renderCards() {
     filtered.forEach(item => {
         const card = document.createElement('div');
         card.className = 'sign-card';
-        
+
         const title = currentLang === 'en' ? item.titleEn : item.titleHi;
         const desc = currentLang === 'en' ? item.descEn : item.hiDescEn;
         const badgeColor = currentMode === 'isl' ? '#059669' : '#4f46e5';
@@ -1250,11 +1264,12 @@ function renderCards() {
             <p style="color: #475569; font-size: 14px; margin: 0 0 15px 0; line-height: 1.4;">💬 ${desc}</p>
             <div style="font-size: 13px; color: ${badgeColor}; font-weight: 600;">👁️ ${currentLang === 'en' ? 'View Details & Notes →' : 'विवरण और नोट्स देखें →'}</div>
         `;
-        
+
         card.addEventListener('click', () => openDetailModal(item.id));
         cardsGrid.appendChild(card);
     });
 }
+
 
 function toggleLanguage() {
     currentLang = currentLang === 'en' ? 'hi' : 'en';
