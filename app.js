@@ -429,7 +429,128 @@ const islOfficialData = [
         educatorNote: 'Guide learners through each turn of the zig-zag stroke clearly.',
         hiEducatorNote: 'शिक्षार्थियों को ज़िग-ज़ैग के हर मोड़ को स्पष्ट रूप से दिखाएं।'
     },
-  
+  // --- ISL OFFICIAL (ISLRTC) COUNTING: 1 TO 10 (ENGLISH + HINDI) ---
+    {
+        id: 'isl-count-1',
+        category: 'counting',
+        titleEn: 'ISL Number 1 (ISLRTC)',
+        titleHi: 'ISL संख्या 1 (एक)',
+        descEn: 'Extend the index finger upward from a closed fist with the palm facing the recipient, per ISLRTC.',
+        hiDescEn: 'ISLRTC के अनुसार, प्राप्तकर्ता की ओर हथेली रखते हुए बंद मुट्ठी से तर्जनी को ऊपर फैलाएं।',
+        grade: 'ISL Numeracy Level 1',
+        hiGrade: 'ISL संख्यात्मकता स्तर 1',
+        educatorNote: 'Core reference for roll call and basic classroom counting.',
+        hiEducatorNote: 'हाजिरी और कक्षा की शुरुआती गिनती के लिए मुख्य संदर्भ।'
+    },
+    {
+        id: 'isl-count-2',
+        category: 'counting',
+        titleEn: 'ISL Number 2 (ISLRTC)',
+        titleHi: 'ISL संख्या 2 (दो)',
+        descEn: 'Raise the index and middle fingers upward together with remaining fingers folded, per ISLRTC.',
+        hiDescEn: 'ISLRTC के अनुसार, शेष उंगलियों को मोड़कर तर्जनी और मध्यमा को साथ में ऊपर उठाएं।',
+        grade: 'ISL Numeracy Level 1',
+        hiGrade: 'ISL संख्यात्मकता स्तर 1',
+        educatorNote: 'Keep posture steady so learners can count each extended finger clearly.',
+        hiEducatorNote: 'मुद्रा स्थिर रखें ताकि छात्र हर उठी हुई उंगली को स्पष्ट गिन सकें।'
+    },
+    {
+        id: 'isl-count-3',
+        category: 'counting',
+        titleEn: 'ISL Number 3 (ISLRTC)',
+        titleHi: 'ISL संख्या 3 (तीन)',
+        descEn: 'Extend the index, middle, and ring fingers upward while securing the thumb and pinky, per ISLRTC.',
+        hiDescEn: 'ISLRTC के अनुसार, अंगूठे और छोटी उंगली को संभालते हुए तर्जनी, मध्यमा और अनामिका को ऊपर फैलाएं।',
+        grade: 'ISL Numeracy Level 1',
+        hiGrade: 'ISL संख्यात्मकता स्तर 1',
+        educatorNote: 'Helpful visual check when transitioning students from finger counting to numerals.',
+        hiEducatorNote: 'उंगलियों से अंकों की ओर बढ़ने पर यह स्पष्ट दृश्य जांच देता है।'
+    },
+    {
+        id: 'isl-count-4',
+        category: 'counting',
+        titleEn: 'ISL Number 4 (ISLRTC)',
+        titleHi: 'ISL संख्या 4 (चार)',
+        descEn: 'Extend all four fingers upward with the thumb folded across the palm, following ISLRTC norms.',
+        hiDescEn: 'ISLRTC मानदंडों के अनुसार, अंगूठे को हथेली पर मोड़कर चारों उंगलियों को ऊपर फैलाएं।',
+        grade: 'ISL Numeracy Level 1',
+        hiGrade: 'ISL संख्यात्मकता स्तर 1',
+        educatorNote: 'Maintain clear visibility of all four fingers in group instruction.',
+        hiEducatorNote: 'समूह शिक्षण में चारों उंगलियों की स्पष्ट दृश्यता बनाए रखें।'
+    },
+    {
+        id: 'isl-count-5',
+        category: 'counting',
+        titleEn: 'ISL Number 5 (ISLRTC)',
+        titleHi: 'ISL संख्या 5 (पांच)',
+        descEn: 'Open all five fingers and the thumb outward with palm oriented clearly, per ISLRTC guidelines.',
+        hiDescEn: 'ISLRTC दिशानिर्देशों के अनुसार, हथेली स्पष्ट रखते हुए सभी पांचों उंगलियों और अंगूठे को फैलाएं।',
+        grade: 'ISL Numeracy Level 1',
+        hiGrade: 'ISL संख्यात्मकता स्तर 1',
+        educatorNote: 'Supports early addition games and visual quantity matching.',
+        hiEducatorNote: 'शुरुआती जोड़ के खेल और मात्रा मिलान में सहायक है।'
+    },
+    {
+        id: 'isl-count-6',
+        category: 'counting',
+        titleEn: 'ISL Number 6 (ISLRTC)',
+        titleHi: 'ISL संख्या 6 (छह)',
+        descEn: 'Represent six using standard ISLRTC two-hand or sequential numeracy handshape reference.',
+        hiDescEn: 'ISLRTC मानक संख्यात्मकता संदर्भ के अनुसार छह की आकृति या संयोजन दिखाएं।',
+        grade: 'ISL Numeracy Level 1',
+        hiGrade: 'ISL संख्यात्मकता स्तर 1',
+        educatorNote: 'Verify regional ISLRTC chart alignment when teaching multi-digit sums.',
+        hiEducatorNote: 'एकाधिक अंकों के जोड़ सिखाते समय ISLRTC चार्ट के अनुरूप मिलान करें।'
+    },
+    {
+        id: 'isl-count-7',
+        category: 'counting',
+        titleEn: 'ISL Number 7 (ISLRTC)',
+        titleHi: 'ISL संख्या 7 (सात)',
+        descEn: 'Represent seven following ISLRTC numeracy guidelines with clear hand positioning.',
+        hiDescEn: 'ISLRTC संख्यात्मकता दिशानिर्देशों के अनुसार स्पष्ट हाथ की स्थिति के साथ सात दिखाएं।',
+        grade: 'ISL Numeracy Level 1',
+        hiGrade: 'ISL संख्यात्मकता स्तर 1',
+        educatorNote: 'Keep demonstrations slow for learners practicing number recall.',
+        hiEducatorNote: 'संख्या याद करने का अभ्यास कर रहे छात्रों के लिए प्रदर्शन धीमा रखें।'
+    },
+    {
+        id: 'isl-count-8',
+        category: 'counting',
+        titleEn: 'ISL Number 8 (ISLRTC)',
+        titleHi: 'ISL संख्या 8 (आठ)',
+        descEn: 'Represent eight aligned with ISLRTC classroom numeracy reference standards.',
+        hiDescEn: 'ISLRTC कक्षा संख्यात्मकता मानकों के अनुरूप आठ का संकेत दिखाएं।',
+        grade: 'ISL Numeracy Level 1',
+        hiGrade: 'ISL संख्यात्मकता स्तर 1',
+        educatorNote: 'Pair with flashcard numerals for bilingual reinforcement.',
+        hiEducatorNote: 'द्विभाषी अभ्यास के लिए अंक फ्लैशकार्ड के साथ मिलाकर दिखाएं।'
+    },
+    {
+        id: 'isl-count-9',
+        category: 'counting',
+        titleEn: 'ISL Number 9 (ISLRTC)',
+        titleHi: 'ISL संख्या 9 (नौ)',
+        descEn: 'Represent nine according to ISLRTC numeracy handshape conventions.',
+        hiDescEn: 'ISLRTC संख्यात्मकता परंपराओं के अनुसार नौ का संकेत प्रस्तुत करें।',
+        grade: 'ISL Numeracy Level 1',
+        hiGrade: 'ISL संख्यात्मकता स्तर 1',
+        educatorNote: 'Ensure consistent palm orientation before moving to two-digit numbers.',
+        hiEducatorNote: 'दो अंकों की संख्याओं पर जाने से पहले हथेली की दिशा एकसमान रखें।'
+    },
+    {
+        id: 'isl-count-10',
+        category: 'counting',
+        titleEn: 'ISL Number 10 (ISLRTC)',
+        titleHi: 'ISL संख्या 10 (दस)',
+        descEn: 'Represent ten following ISLRTC standard numeracy guidance for inclusive classrooms.',
+        hiDescEn: 'समावेशी कक्षाओं के लिए ISLRTC मानक संख्यात्मकता मार्गदर्शन के अनुसार दस दिखाएं।',
+        grade: 'ISL Numeracy Level 1',
+        hiGrade: 'ISL संख्यात्मकता स्तर 1',
+        educatorNote: 'Marks completion of the first decade in classroom counting drills.',
+        hiEducatorNote: 'कक्षा के गिनती अभ्यास में पहले दहाई चक्र को पूरा करता है।'
+    }
+
 ];
 
 let currentMode = 'asl';
