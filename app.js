@@ -269,7 +269,104 @@ const aslUniversalData = [
         educatorNote: 'Helpful for dismissal routines and family discussions.',
         hiEducatorNote: 'छुट्टी के समय और परिवार से जुड़ी बातचीत में उपयोगी है।'
     },
-  
+  // --- ASL MODE: HINDI VARNMALA PHONETIC REFERENCE (ENGLISH + HINDI) ---
+    {
+        id: 'asl-hindi-a',
+        category: 'hindi',
+        titleEn: 'Hindi Varnmala - अ (A)',
+        titleHi: 'हिंदी वर्णमाला - अ (A)',
+        descEn: 'Phonetic classroom bridge for vowel "A" (अ) when pairing ASL fingerspelling with Hindi literacy.',
+        hiDescEn: 'ASL फिंगरस्पेलिंग के साथ हिंदी साक्षरता जोड़ते समय स्वर "अ" के लिए ध्वन्यात्मक संदर्भ।',
+        grade: 'Bilingual Literacy - Swar',
+        hiGrade: 'द्विभाषी साक्षरता - स्वर',
+        educatorNote: 'In ASL mode this acts as a phonetic note; switch to Official ISL for ISLRTC alignment.',
+        hiEducatorNote: 'ASL मोड में यह उच्चारण संदर्भ है; ISLRTC मिलान के लिए Official ISL मोड चुनें।'
+    },
+    {
+        id: 'asl-hindi-aa',
+        category: 'hindi',
+        titleEn: 'Hindi Varnmala - आ (Aa)',
+        titleHi: 'हिंदी वर्णमाला - आ (Aa)',
+        descEn: 'Phonetic classroom bridge for long vowel "Aa" (आ) with open mouth posture.',
+        hiDescEn: 'खुले उच्चारण के साथ दीर्घ स्वर "आ" के लिए द्विभाषी कक्षा संदर्भ।',
+        grade: 'Bilingual Literacy - Swar',
+        hiGrade: 'द्विभाषी साक्षरता - स्वर',
+        educatorNote: 'Helpful for students transitioning between English phonics and Devanagari.',
+        hiEducatorNote: 'अंग्रेजी ध्वनि और देवनागरी के बीच तालमेल बिठाने में सहायक है।'
+    },
+    {
+        id: 'asl-hindi-i',
+        category: 'hindi',
+        titleEn: 'Hindi Varnmala - इ / ई (I / Ee)',
+        titleHi: 'हिंदी वर्णमाला - इ / ई',
+        descEn: 'Phonetic classroom bridge for short and long "I" vowels in Hindi reading drills.',
+        hiDescEn: 'हिंदी पठन अभ्यास में ह्रस्व और दीर्घ "इ / ई" स्वरों के लिए संदर्भ।',
+        grade: 'Bilingual Literacy - Swar',
+        hiGrade: 'द्विभाषी साक्षरता - स्वर',
+        educatorNote: 'Pair with lip-reading cues only when appropriate for the learner.',
+        hiEducatorNote: 'छात्र की आवश्यकता के अनुसार ही होंठों के संकेत साथ रखें।'
+    },
+    {
+        id: 'asl-hindi-u',
+        category: 'hindi',
+        titleEn: 'Hindi Varnmala - उ / ऊ (U / Oo)',
+        titleHi: 'हिंदी वर्णमाला - उ / ऊ',
+        descEn: 'Phonetic classroom bridge for rounded "U" vowels in Hindi primers.',
+        hiDescEn: 'हिंदी प्रवेशिका में "उ / ऊ" स्वरों के लिए द्विभाषी संदर्भ।',
+        grade: 'Bilingual Literacy - Swar',
+        hiGrade: 'द्विभाषी साक्षरता - स्वर',
+        educatorNote: 'Use alongside visual flashcards for early decoding.',
+        hiEducatorNote: 'शुरुआती पहचान के लिए दृश्य फ्लैशकार्ड के साथ उपयोग करें।'
+    },
+    {
+        id: 'asl-hindi-ka',
+        category: 'hindi',
+        titleEn: 'Hindi Varnmala - क (Ka)',
+        titleHi: 'हिंदी वर्णमाला - क (Ka)',
+        descEn: 'Consonant entry "Ka" (क) mapped to ASL "K" fingerspelling bridge for bilingual notes.',
+        hiDescEn: 'द्विभाषी नोट्स के लिए व्यंजन "क" का ASL "K" संदर्भ सेतु।',
+        grade: 'Bilingual Literacy - Vyanjan',
+        hiGrade: 'द्विभाषी साक्षरता - व्यंजन',
+        educatorNote: 'For certified Indian classroom signs, verify against Official ISL (ISLRTC).',
+        hiEducatorNote: 'भारतीय कक्षा के मानक संकेतों के लिए Official ISL (ISLRTC) से मिलान करें।'
+    },
+    {
+        id: 'asl-hindi-kha',
+        category: 'hindi',
+        titleEn: 'Hindi Varnmala - ख (Kha)',
+        titleHi: 'हिंदी वर्णमाला - ख (Kha)',
+        descEn: 'Aspirated consonant "Kha" (ख) reference entry for bilingual educators.',
+        hiDescEn: 'द्विभाषी शिक्षकों के लिए महाप्राण व्यंजन "ख" का संदर्भ।',
+        grade: 'Bilingual Literacy - Vyanjan',
+        hiGrade: 'द्विभाषी साक्षरता - व्यंजन',
+        educatorNote: 'Focus on consonant family grouping (क, ख, ग, घ).',
+        hiEducatorNote: 'व्यंजन परिवार (क, ख, ग, घ) के समूह में अभ्यास कराएं।'
+    },
+    {
+        id: 'asl-hindi-ga',
+        category: 'hindi',
+        titleEn: 'Hindi Varnmala - ग (Ga)',
+        titleHi: 'हिंदी वर्णमाला - ग (Ga)',
+        descEn: 'Consonant "Ga" (ग) bilingual classroom reference entry.',
+        hiDescEn: 'व्यंजन "ग" के लिए द्विभाषी कक्षा संदर्भ प्रविष्टि।',
+        grade: 'Bilingual Literacy - Vyanjan',
+        hiGrade: 'द्विभाषी साक्षरता - व्यंजन',
+        educatorNote: 'Keep card descriptions concise during dictations.',
+        hiEducatorNote: 'श्रुतलेख या अभ्यास के दौरान विवरण संक्षिप्त रखें।'
+    },
+    {
+        id: 'asl-hindi-ma',
+        category: 'hindi',
+        titleEn: 'Hindi Varnmala - म (Ma)',
+        titleHi: 'हिंदी वर्णमाला - म (Ma)',
+        descEn: 'Consonant "Ma" (म) bilingual literacy reference entry.',
+        hiDescEn: 'व्यंजन "म" के लिए द्विभाषी साक्षरता संदर्भ।',
+        grade: 'Bilingual Literacy - Vyanjan',
+        hiGrade: 'द्विभाषी साक्षरता - व्यंजन',
+        educatorNote: 'Useful for two-letter Hindi words like मन or मत.',
+        hiEducatorNote: 'मन या मत जैसे दो अक्षर के हिंदी शब्दों में उपयोगी है।'
+    }
+
 ];
 
 const islOfficialData = [
