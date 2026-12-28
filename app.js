@@ -26,7 +26,8 @@ const aslUniversalData = [
     { id: 'asl-w', category: 'alphabet', titleEn: 'Letter W', titleHi: 'वर्ण W', descEn: 'Extend index, middle, and ring fingers spread out.', hiDescEn: 'Teen ungliyan failakar upar.', grade: 'Grade 1 - Early Literacy', hiGrade: 'कक्षा 1 - शुरुआती साक्षरता', educatorNote: 'Thumb and pinky touch.', hiEducatorNote: 'Angutha aur pinky touch hon.' },
     { id: 'asl-x', category: 'alphabet', titleEn: 'Letter X', titleHi: 'वर्ण X', descEn: 'Hook index finger inward like a bent hook.', hiDescEn: 'Index finger ko hook ki tarah modein.', grade: 'Grade 1 - Early Literacy', hiGrade: 'कक्षा 1 - शुरुआती साक्षरता', educatorNote: 'Pirate hook gesture.', hiEducatorNote: 'Pirate hook jaisa.' },
     { id: 'asl-y', category: 'alphabet', titleEn: 'Letter Y', titleHi: 'वर्ण Y', descEn: 'Extend thumb and pinky outward to sides.', hiDescEn: 'Angutha aur pinky side mein bahar.', grade: 'Grade 1 - Early Literacy', hiGrade: 'कक्षा 1 - शुरुआती साक्षरता', educatorNote: 'Used for cool or phone sign.', hiEducatorNote: 'Phone sign jaisa.' },
-    { id: 'asl-z', category: 'alphabet', titleEn: 'Letter Z', titleHi: 'वर्ण Z', descEn: 'Point index and trace zig-zag shape of Z.', hiDescEn: 'Hawa mein Z ka zig-zag banayein.', grade: 'Grade 1 - Early Literacy', hiGrade: 'कक्षा 1 - शुरुआती साक्षरता', educatorNote: 'Motion sign tracing path.', hiEducatorNote: 'Motion sign hai.' }
+    { id: 'asl-z', category: 'alphabet', titleEn: 'Letter Z', titleHi: 'वर्ण Z', descEn: 'Point index and trace zig-zag shape of Z.', hiDescEn: 'Hawa mein Z ka zig-zag banayein.', grade: 'Grade 1 - Early Literacy', hiGrade: 'कक्षा 1 - शुरुआती साक्षरता', educatorNote: 'Motion sign tracing path.', hiEducatorNote: 'Motion sign hai.' },
+  
 ];
 
 const islOfficialData = [
